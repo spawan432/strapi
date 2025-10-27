@@ -1,0 +1,69 @@
+{
+  "kind": "collectionType",
+  "collectionName": "audit_logs",
+  "info": {
+    "singularName": "audit-log",
+    "pluralName": "audit-logs",
+    "displayName": "Audit Log",
+    "description": "Stores audit trail of content changes"
+  },
+  "options": {
+    "draftAndPublish": false,
+    "comment": ""
+  },
+  "pluginOptions": {
+    "content-manager": {
+      "visible": true
+    },
+    "content-type-builder": {
+      "visible": false
+    }
+  },
+  "attributes": {
+    "action": {
+      "type": "enumeration",
+      "enum": ["create", "update", "delete", "publish", "unpublish"],
+      "required": true,
+      "configurable": false
+    },
+    "contentType": {
+      "type": "string",
+      "required": true,
+      "configurable": false
+    },
+    "documentId": {
+      "type": "string",
+      "required": true,
+      "configurable": false
+    },
+    "userId": {
+      "type": "integer",
+      "configurable": false
+    },
+    "userName": {
+      "type": "string",
+      "configurable": false
+    },
+    "userEmail": {
+      "type": "string",
+      "configurable": false
+    },
+    "payload": {
+      "type": "json",
+      "configurable": false
+    },
+    "changedFields": {
+      "type": "json",
+      "configurable": false
+    },
+    "previousValues": {
+      "type": "json",
+      "configurable": false
+    },
+    "timestamp": {
+      "type": "datetime",
+      "required": true,
+      "configurable": false
+    }
+  }
+}
